@@ -24,7 +24,6 @@ Por cada jugadores, muestra un texto durante 5 segundos. Supongamos que hay 6 ju
         Elige la palabra con la cual jugar, mediante choseWord().
         Elige un índice mediante choseIndex()
         Crea la lista mediante makeList
-        Oculta la pantalla 'Nuevo Juego' y muestra la pantalla 'Ver palabra/Impostor'.
 }
 
 * choseWord(){
@@ -46,3 +45,13 @@ Por cada jugadores, muestra un texto durante 5 segundos. Supongamos que hay 6 ju
 * newGame(){
     Resetea todo o vuelve a correr la función newWord (después lo decido).
 }
+
+## Intento de usar Ver Palabra en vez de lista
+Creo una variable (turn) inicializada en 0, que sirve como índice del jugador que hizo click en 'Ver Palabra';
+Al hacer click en 'Ver Palabra':
+    - Si turn es igual choseIndex:
+        - Muestro 'Impostor'
+    - Caso contrario:
+        - Muestro la palabra
+    
+    En cualquier caso, sumo 1 a la variable turn
