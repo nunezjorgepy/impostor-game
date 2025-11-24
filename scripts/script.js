@@ -59,11 +59,10 @@ function showWord() {
     } else {
         wordToPlayWith.textContent = word
     }
-    wordToPlayWith.classList.add('show-word')
 
     setTimeout(
         () => {
-            wordToPlayWith.classList.remove('show-word')
+            wordToPlayWith.textContent = ''
         }, 3000
     )
 
