@@ -28,6 +28,7 @@ newWord.addEventListener(
     () => {
         word = choseWord()
         index = choseIndex()
+        turn = 0
     }
 )
 
@@ -58,6 +59,13 @@ function showWord() {
     } else {
         wordToPlayWith.textContent = word
     }
+    wordToPlayWith.classList.add('show-word')
+
+    setTimeout(
+        () => {
+            wordToPlayWith.classList.remove('show-word')
+        }, 3000
+    )
 
     turn++
 }
