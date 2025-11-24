@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Impostor</title>
+    <meta name="description" content="Juego del impostor, donde el resto tiene que adivinar quién es">
+    <meta name="keywords" content="impostor, juego, palabras, diversión">
+    <meta name="author" content="Jorge Nuñez">
+
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+    <main>
+        <div class="main_flex center_elements">
+            <!-- Pantalla para elegir cantidad de jugadores y comenzar el juego -->
+            <div class="options-screen center_elements">
+                <button class="show-rules">
+                    <i class="bi bi-question-circle"></i>
+                </button>
+    
+                <div class="main-options center_elements">
+                    <div class="input-container center_elements">
+                        <label class="players-label" for="players">Jugadores</label>
+                        <input name="players" id="players" class="players center_elements" placeholder="0">
+                    </div>
+    
+                    <button class="btn-primary start-playing">Nueva Palabra</button>
+                </div>
+            </div>
+
+            <!-- Pantalla donde se ve la palabra elegida o quién es el impostor -->
+            <div class="show-word-impostor-container center_elements">
+                <button class="btn-primary btn-show-word">Ver Palabra</button>
+                <div class="word-container">
+                    PALABRA
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <script src="./scripts/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+:root{
+    --main-bg-color: #fcf9f988;
+    --btn-bg-color: rgb(61, 163, 61);
+    --btn-border-color: rgb(41, 131, 41);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.center_elements{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    min-height: 100dvh;
+    background-color: var(--main-bg-color);
+}
+
+button{
+    border: none;
+    cursor: pointer;
+}
+
+.main_flex{
+    width: min(500px, 100%);
+}
+.main-options, .options-screen{
+    width: 100%;
+}
+
+
+/* 
+========================================
+Pantalla Nueva Palabra
+========================================
+*/
+.show-rules{
+    margin: 20px 0 50px;
+    border-radius: 50%;
+    background-color: var(--main-bg-color);
+}
+.show-rules i{
+    background-color: none;
+}
+
+.players-label{
+    font-size: 20px;
+    text-transform: uppercase;
+}
+.players{
+    margin: 10px 0 30px;
+    border: 2px solid black;
+    border-radius: 4px;
+    background-color: white;
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    text-align: center;
+    outline: none;
+}
+
+.btn-primary{
+    width: 70%;
+    height: 30px;
+    background-color: var(--btn-border-color);
+    border: 2.5px solid var(--btn-bg-color);
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+/* 
+========================================
+Pantalla Ver Palabra
+========================================
+*/
+.show-word-impostor-container{
+    width: 100%;
+    margin-top: 30px;
+}
+
+.word-container{
+    color: var(--main-bg-color);
+    user-select: none;
+    margin-top: 50px;
+    font-size: 36px;
+}
+
+.show-word{
+    color: black;
+}
+
