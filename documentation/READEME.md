@@ -55,3 +55,5 @@ Al hacer click en 'Ver Palabra':
         - Muestro la palabra
     
     En cualquier caso, sumo 1 a la variable turn
+
+# Tutorial para borde dinámico

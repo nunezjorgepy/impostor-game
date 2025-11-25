@@ -93,12 +93,38 @@ Pantalla Ver Palabra
     margin-top: 30px;
 }
 
-.word-container{
-    user-select: none;
+.outer-word{
+    background-image: conic-gradient(blue 0deg, transparent var(--angle));
+    width: 260px;
+    height: 80px;
     margin-top: 50px;
+}
+.word-container{
+    width: 250px;
+    height: 70px;
+    text-align: center;
+    background-color: white;
+    padding: 5px;
+    user-select: none;
     font-size: 36px;
+    transform: translateY(5px);
 }
 
+.border-animation{
+    animation: rotating-border 5s ease-in;
+}
 
+@property --angle{
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
 
-
+@keyframes rotating-border {
+    from {
+        --angle: 0deg
+    }
+    to {
+        --angle: 600deg
+    }
+}
