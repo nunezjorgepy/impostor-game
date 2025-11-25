@@ -46,14 +46,6 @@ button{
 Pantalla Nueva Palabra
 ========================================
 */
-.show-rules{
-    margin: 20px 0 50px;
-    border-radius: 50%;
-    background-color: var(--main-bg-color);
-}
-.show-rules i{
-    background-color: none;
-}
 
 .players-label{
     font-size: 20px;
@@ -75,7 +67,7 @@ Pantalla Nueva Palabra
     width: 70%;
     height: 30px;
     background-color: var(--btn-border-color);
-    border: 2.5px solid var(--btn-bg-color);
+    border: 3px solid var(--btn-bg-color);
     color: white;
     font-weight: 700;
     text-transform: uppercase;

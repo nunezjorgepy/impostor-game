@@ -4,6 +4,7 @@ import wordList from "../utils/word-list.js";
 const playersElement = document.getElementById('players')
 const newWord = document.getElementById('new-word')
 const showWordBtn = document.getElementById('btn-show-word')
+const outerWordContainer = document.getElementById('outer-word-container')
 const wordToPlayWith = document.getElementById('word-to-play-with')
 
 /* Variables */
@@ -66,5 +67,17 @@ function showWord() {
         }, 3000
     )
 
+    addAndRemoveAnimation()
+
     turn++
+}
+
+function addAndRemoveAnimation() {
+    outerWordContainer.classList.add('border-animation')
+    setTimeout(
+        () => {
+            outerWordContainer.classList.remove('border-animation')
+        },
+        3000
+    )
 }
