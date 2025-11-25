@@ -94,24 +94,25 @@ Pantalla Ver Palabra
 }
 
 .outer-word{
+    border-radius: 50%;
+    justify-content: center;
     background-image: conic-gradient(blue 0deg, transparent var(--angle));
     width: 260px;
-    height: 80px;
+    height: 260px;
     margin-top: 50px;
 }
 .word-container{
-    width: 250px;
-    height: 70px;
-    text-align: center;
+    justify-content: center;
+    width: 245px;
+    height: 245px;
     background-color: white;
-    padding: 5px;
     user-select: none;
     font-size: 36px;
-    transform: translateY(5px);
+    border-radius: 50%;
 }
 
 .border-animation{
-    animation: rotating-border 5s ease-in;
+    animation: rotating-border 3s ease-in;
 }
 
 @property --angle{
